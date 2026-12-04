@@ -1,0 +1,30 @@
+# secrets - NEVER commit
+.env
+*.env.local
+backend-python/secrets/*
+!backend-python/secrets/.gitkeep
+serviceAccountKey.json
+*-firebase-adminsdk-*.json
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# java
+backend-java/target/
+backend-java/data/
+*.class
+*.mv.db
+*.trace.db
+.idea/
+*.iml
+# edge runtime data and model
+edge/data/*
+!edge/data/.gitkeep
+edge/passenger_counter/models/*
+!edge/passenger_counter/models/.gitkeep
+*.pt
+# frontend
+frontend/node_modules/
+frontend/dist/
+.DS_Store

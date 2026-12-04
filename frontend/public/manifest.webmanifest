@@ -1,0 +1,9 @@
+{
+  "name": "Smart Bus - live bus status",
+  "short_name": "Bus status",
+  "start_url": "/passenger",
+  "display": "standalone",
+  "background_color": "#f1f4f6",
+  "theme_color": "#12263a",
+  "icons": [{ "src": "/bus.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
